@@ -17,6 +17,7 @@ enum th_io_state_flag
 
 typedef enum th_io_state th_io_state;
 typedef enum th_io_state_flag th_io_state_flag;
+typedef struct th_io th_io;
 
 struct th_io
 {
@@ -28,8 +29,6 @@ struct th_io
 	th_u1 *data_limit_i;
 	th_u1 *data_limit_o;
 };
-
-typedef struct th_io th_io;
 
 extern th_attr_export void th_io_init(th_io *self, th_u1 *data, th_up data_size);
 

@@ -2,6 +2,9 @@
 #define th_include_vm
 #define th_include_vm_impl
 
+typedef struct th_vm th_vm;
+typedef struct th_vm_stack th_vm_stack;
+
 struct th_vm_stack
 {
 	th_u1 *data;
@@ -11,12 +14,9 @@ struct th_vm_stack
 
 struct th_vm
 {
-	struct th_vm_stack stack;
-	struct th_vm_stack stack_return;
+	th_vm_stack stack;
+	th_vm_stack stack_return;
 };
-
-typedef struct th_vm th_vm;
-typedef struct th_vm_stack th_vm_stack;
 
 extern th_attr_export th_u1 th_vm_stack_in_1(th_vm_stack *self);
 extern th_attr_export th_u2 th_vm_stack_in_2(th_vm_stack *self);
