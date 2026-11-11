@@ -17,7 +17,6 @@ enum th_vm_op
 
 enum th_vm_op_width
 {
-	th_vm_op_size_nil,
 	th_vm_op_size_1,
 	th_vm_op_size_2,
 	th_vm_op_size_4
