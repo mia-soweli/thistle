@@ -26,4 +26,6 @@ extern th_attr_export th_u1 th_vm_stack_out_1(th_vm_stack *self, th_u1 data);
 extern th_attr_export th_u2 th_vm_stack_out_2(th_vm_stack *self, th_u2 data);
 extern th_attr_export th_u4 th_vm_stack_out_4(th_vm_stack *self, th_u4 data);
 
+extern th_attr_export void th_vm_interpret(th_vm *self, th_u2 inst);
+
 #endif
