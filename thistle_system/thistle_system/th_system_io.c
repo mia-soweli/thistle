@@ -1,4 +1,4 @@
-#include <thistle_core/th_core.h>
+#include <thistle_system/th_system.h>
 
 th_attr_export
 void

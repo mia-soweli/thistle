@@ -8,10 +8,10 @@ thl_core_o=\
 	thistle_core/thistle_core/th_core_io.$O\
 
 thl_core_h=\
-	thistle_core/thistle_core/th_core.h\
-	thistle_core/thistle_core/th_core_io.h\
-	thistle_core/thistle_core_p9/thistle_core/th_core_type.h\
-	thistle_core/thistle_core_p9/thistle_core/th_core_type_attributes.h\
+	thistle_core/thistle_core/th_system.h\
+	thistle_core/thistle_core/th_system_io.h\
+	thistle_core/thistle_core_p9/thistle_core/th_system_type.h\
+	thistle_core/thistle_core_p9/thistle_core/th_system_type_attributes.h\
 
 thl=libthistle.a
 thl_o=\

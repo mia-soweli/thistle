@@ -1,1 +1,1 @@
-#include <thistle_core/th_core.h>
+#include <thistle/th.h>

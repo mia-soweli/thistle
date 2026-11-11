@@ -1,6 +1,6 @@
-#ifndef th_include_core_io
-#define th_include_core_io
-#define th_include_core_io_impl
+#ifndef th_include_system_io
+#define th_include_system_io
+#define th_include_system_io_impl
 
 enum th_io_state
 {

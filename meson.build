@@ -22,21 +22,21 @@ th_compiler_c_args += th_compiler_c.get_supported_arguments(
 add_project_arguments(th_compiler_c_args, language: 'c')
 add_project_link_arguments(th_compiler_c_args_link, language: 'c')
 
-thl_core_source_include = []
-thl_core_source = []
+thl_system_source_include = []
+thl_system_source = []
 
-thl_core_source_include += [ 'thistle_core' ]
-thl_core_source += [
-	'thistle_core/thistle_core/th_core.c',
-	'thistle_core/thistle_core/th_core.h',
-	'thistle_core/thistle_core/th_core.c',
-	'thistle_core/thistle_core/th_core_io.h',
+thl_system_source_include += [ 'thistle_system' ]
+thl_system_source += [
+	'thistle_system/thistle_system/th_system.c',
+	'thistle_system/thistle_system/th_system.h',
+	'thistle_system/thistle_system/th_system_io.c',
+	'thistle_system/thistle_system/th_system_io.h',
 ]
 
-thl_core_source_include += [ 'thistle_core/thistle_core_p' ]
-thl_core_source += [
-	'thistle_core/thistle_core_p/thistle_core/th_core_type.h',
-	'thistle_core/thistle_core_p/thistle_core/th_core_type_attributes.h',
+thl_system_source_include += [ 'thistle_system/thistle_system_p' ]
+thl_system_source += [
+	'thistle_system/thistle_system_p/thistle_system/th_system_type.h',
+	'thistle_system/thistle_system_p/thistle_system/th_system_type_attributes.h',
 ]
 
 thl_source_include = []
@@ -52,8 +52,8 @@ thl_source += [
 	'thistle/thistle/th_vm_op.h',
 ]
 
-thl_core = library('thistle_core', sources: thl_core_source, include_directories: thl_core_source_include)
-thl_core_dependency = declare_dependency(link_with: thl_core, include_directories: thl_core_source_include)
-thl = library('thistle', sources: thl_source, include_directories: thl_source_include, dependencies: thl_core_dependency)
+thl_system = library('thistle_system', sources: thl_system_source, include_directories: thl_system_source_include)
+thl_system_dep = declare_dependency(link_with: thl_system, include_directories: thl_system_source_include)
+thl = library('thistle', sources: thl_source, include_directories: thl_source_include, dependencies: thl_system_dep)
 
 summary({})

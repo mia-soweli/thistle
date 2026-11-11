@@ -1,6 +1,6 @@
-#ifndef th_include_core_type
-#define th_include_core_type
-#define th_include_core_type_impl
+#ifndef th_include_system_type
+#define th_include_system_type
+#define th_include_system_type_impl
 
 #include <u.h>
 #include <libc.h>
