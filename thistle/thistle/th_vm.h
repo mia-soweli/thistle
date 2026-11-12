@@ -9,6 +9,8 @@ typedef struct th_vm_mem_stack th_vm_mem_stack;
 struct th_vm_mem
 {
 	th_u1 *data;
+	th_u4 address;
+	th_u4 address_end;
 };
 
 struct th_vm_mem_stack
@@ -24,6 +26,8 @@ struct th_vm
 	th_vm_mem_stack stack_return;
 	th_vm_mem *mem;
 };
+
+extern th_attr_export th_vm_mem* th_vm_mem_walk(th_vm_mem *self, th_u4 data_address);
 
 extern th_attr_export th_u1 th_vm_mem_in_1(th_vm_mem *self, th_u4 data_address);
 extern th_attr_export th_u2 th_vm_mem_in_2(th_vm_mem *self, th_u4 data_address);
