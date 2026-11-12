@@ -13,6 +13,7 @@ BraceWrapping:
   AfterStruct: true
   SplitEmptyFunction: true
   SplitEmptyRecord: true
+ColumnLimit: 120
 IndentCaseBlocks: true
 IndentCaseLabels: true
 IndentWidth: 4
