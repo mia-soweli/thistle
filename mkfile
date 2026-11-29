@@ -16,12 +16,14 @@ thl=libthistle.a
 thl_o=\
 	thistle/thistle/th.$O\
 	thistle/thistle/th_vm.$O\
-	thistle/thistle/th_vm_op.$O\
+	thistle/thistle/th_vm_mem.$O\
+	thistle/thistle/th_vm_mem_stack.$O\
 
 thl_h=\
 	thistle/thistle/th.h\
 	thistle/thistle/th_vm.h\
-	thistle/thistle/th_vm_op.h\
+	thistle/thistle/th_vm_mem.h\
+	thistle/thistle/th_vm_mem_stack.h\
 
 all:V: $thl $thl_system
 

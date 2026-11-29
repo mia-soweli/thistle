@@ -46,8 +46,10 @@ thl_source += [
 	'thistle/thistle/th.h',
 	'thistle/thistle/th_vm.c',
 	'thistle/thistle/th_vm.h',
-	'thistle/thistle/th_vm_op.c',
-	'thistle/thistle/th_vm_op.h',
+	'thistle/thistle/th_vm_mem.c',
+	'thistle/thistle/th_vm_mem.h',
+    'thistle/thistle/th_vm_mem_stack.c',
+    'thistle/thistle/th_vm_mem_stack.h',
 ]
 
 thl_system = library('thistle_system', sources: thl_system_source, include_directories: thl_system_source_include)
