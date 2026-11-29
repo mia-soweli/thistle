@@ -29,8 +29,6 @@ thl_system_source_include += [ 'thistle_system' ]
 thl_system_source += [
 	'thistle_system/thistle_system/th_system.c',
 	'thistle_system/thistle_system/th_system.h',
-	'thistle_system/thistle_system/th_system_io.c',
-	'thistle_system/thistle_system/th_system_io.h',
 ]
 
 thl_system_source_include += [ 'thistle_system/thistle_system_p' ]

@@ -5,7 +5,6 @@ CFLAGS=$CFLAGS -Ithistle_system -Ithistle_system/thistle_system_p9 -Ithistle
 thl_system=libthistle_system.a
 thl_system_o=\
 	thistle_system/thistle_system/th_system.$O\
-	thistle_system/thistle_system/th_system_io.$O\
 
 thl_system_h=\
 	thistle_system/thistle_system/th_system.h\
