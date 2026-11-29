@@ -27,8 +27,6 @@ struct th_vm
 	th_vm_mem *mem;
 };
 
-extern th_attr_export th_vm_mem* th_vm_mem_walk(th_vm_mem *self, th_u4 data_address);
-
 extern th_attr_export th_u1 th_vm_mem_in_1(th_vm_mem *self, th_u4 data_address);
 extern th_attr_export th_u2 th_vm_mem_in_2(th_vm_mem *self, th_u4 data_address);
 extern th_attr_export th_u4 th_vm_mem_in_4(th_vm_mem *self, th_u4 data_address);
